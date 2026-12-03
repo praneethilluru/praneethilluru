@@ -154,15 +154,41 @@ A pair of privacy-first, zero-upload browser applications: **DocuForge** for cli
 
 ## 📊 GitHub Analytics
 
-<p align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=praneethilluru&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=praneethilluru&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
-</p>
-
-<p align="center">
+<div align="center">
   <img src="https://streak-stats.demolab.com?user=praneethilluru&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+---
+
+## 🎯 What I'm Bringing to a Team
+
+<div align="center">
+  <table width="100%">
+    <tr>
+      <td align="center" width="25%">🏗️<br><b>System Design Thinking</b><br><sub>Architecture before code</sub></td>
+      <td align="center" width="25%">⚡<br><b>Performance Mindset</b><br><sub>Efficient by default, not by patch</sub></td>
+      <td align="center" width="25%">🤖<br><b>Applied AI Engineering</b><br><sub>Orchestration over prompt-hacking</sub></td>
+      <td align="center" width="25%">📐<br><b>Clean, Maintainable Code</b><br><sub>Built for the next engineer too</sub></td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## 📫 Let's Connect
+
+<div align="center">
+
+I'm actively looking for **Software Engineering** and **AI/ML Engineering** opportunities where I can build systems that think as well as they scale. If you're working on something hard, technical, and worth solving — let's talk.
+
+<p>
+  <a href="https://www.linkedin.com/in/praneethreddyilluru/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.instagram.com/praneethilluru" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://github.com/praneethilluru" target="_blank"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
-<p align="center">
-  <img src="https://github-profile-trophy-fork.vercel.app/?username=praneethilluru&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4" alt="Trophies" />
-</p>
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=praneethilluru&color=58A6FF&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile Views" />
+
+</div>
